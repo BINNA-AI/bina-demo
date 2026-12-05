@@ -1,0 +1,21 @@
+This folder serves a copy of the Noto Sans Arabic font.
+
+    file      font-d3877dbb0b28.ttf
+    bytes     843008
+    sha256    d3877dbb0b285118ccd2ec701e595a99343f84e90d8b40e8707dca11b4ab2ca9
+    family    Noto Sans Arabic
+    version   2.012
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The full licence text is in OFL.txt, beside this file, and is also available
+with a FAQ at https://scripts.sil.org/OFL
+
+"Noto" is a trademark of Google LLC.
+
+The file is redistributed BYTE FOR BYTE, unmodified: it is the upstream
+variable build of Noto Sans Arabic 2.012. The Reserved Font Name condition of
+the licence (section 3) restricts only a MODIFIED version, so this copy keeps
+the original name legitimately. Do not subset, re-generate or "optimise" this
+file in place - that would make it a modified version under a reserved name.
